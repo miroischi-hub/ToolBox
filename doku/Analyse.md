@@ -50,6 +50,34 @@ Funktionales Risiko = Eintretenswahrscheinlichkeit (ETW) × Ausmass. Beide Fakto
 Besonders relevant sind Doppelbuchungen (Z4), fremde Stornierungen (Z10), Verletzungsgefahren durch fehlende Einführung oder beschädigte Werkzeuge (Z6/Z7) und Datenschutz (Z9). F18 wird trotz Ausschluss aus dem MVP bewertet.
 
 ## Risiko-Portfolio ##
+- X-Achse: funktionales Risiko; niedrig 1–12, hoch 13–25.
+- Y-Achse: Sicherheitsrisiko; niedrig 1–2, hoch 3–5.
 
+### Portfolio (Textdiagramm)
 
-### Zuordnung zu Systemelemente ###
+```text
+Sicherheitsrisiko
+5 |             F10 | F17 F15   F07/F09/F13  F05
+4 | F11/F14 F08/F12/F16 | F06
+3 | F02         F03 | 
+  |-----------------+--------------------------
+2 | F18 F01 F04     |
+1 |                 |
+  +-----------------+--------------------------> Funktionales Risiko
+       1–12                     13–25
+```
+
+Das Textdiagramm zeigt die Quadrantenzuordnung schematisch, nicht massstabsgetreu. Die exakten Koordinaten stehen in A3.
+
+| Quadrant | Bezeichnung | Anforderungen | Konsequenz für Umsetzung und Testtiefe |
+|---|---|---|---|
+| Q1 oben rechts | Hochkritisch | F05, F06, F07, F09, F13, F15, F17 | Prioritär robust implementieren und intensiv positiv, negativ und auf Missbrauch testen. |
+| Q2 oben links | Sicherheitskritisch | F02, F03, F08, F10, F11, F12, F14, F16 | Sicherheitsmechanismen serverseitig umsetzen und gezielt auf Missbrauch testen. |
+| Q3 unten links | Unkritisch | F01, F04, F18 | Mit normalem Aufwand implementieren und durch Funktionstests prüfen, sofern im MVP. |
+| Q4 unten rechts | Funktionskritisch | Keine | Geschäftslogik sorgfältig umsetzen und Grenzwerte sowie Fehlerfälle testen. |
+
+### Pflicht-Testkandidaten für C1
+
+F05, F06, F07, F09, F13, F15, F17: je mindestens ein positiver und ein negativer oder Grenzwerttest. Damit ergeben sich mindestens 14 Testfälle, darunter mindestens drei Sicherheitstests.
+
+## Zuordnung zu Systemelemente ##

@@ -1,8 +1,5 @@
 # Prompt-Protokoll – ToolBox
 
-**Stand:** 01.12.2026
-
-Auszug der funktionalen Prompts zur Implementierung und automatisierten Prüfung. Nachträglich aus dem Chat rekonstruiert; ursprüngliche Prompt-IDs bleiben erhalten.
 
 ## 1. Funktionale Umsetzung
 
@@ -22,7 +19,7 @@ Auszug der funktionalen Prompts zur Implementierung und automatisierten Prüfung
 
 ## 2. Funktionale Tests
 
-### P9 – Fehlende Tests
+### P2 – Fehlende Tests
 
 **Anforderungs-IDs:** F05 F06 F07 F09
 
@@ -36,7 +33,7 @@ Auszug der funktionalen Prompts zur Implementierung und automatisierten Prüfung
 
 ---
 
-### P12 – Automatisierte Tests erstellen
+### P3 – Automatisierte Tests erstellen
 
 **Anforderungs-IDs:** F05 F06 F07 F09
 
@@ -50,7 +47,7 @@ Auszug der funktionalen Prompts zur Implementierung und automatisierten Prüfung
 
 ---
 
-### P13 – Testerkennung
+### P4 – Testerkennung
 
 **Anforderungs-IDs:** F05 F06 F07 F09
 
@@ -64,7 +61,7 @@ Auszug der funktionalen Prompts zur Implementierung und automatisierten Prüfung
 
 ---
 
-### P14 – VS Code und Testlauf
+### P5 – VS Code und Testlauf
 
 **Anforderungs-IDs:** F05 F06 F07 F09
 

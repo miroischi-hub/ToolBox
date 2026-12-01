@@ -66,8 +66,4 @@ Das Textdiagramm zeigt die Quadrantenzuordnung schematisch, nicht massstabsgetre
 | Q3 unten links | Unkritisch | F01, F04, F18 | Mit normalem Aufwand implementieren und durch Funktionstests prüfen, sofern im MVP. |
 | Q4 unten rechts | Funktionskritisch | Keine | Geschäftslogik sorgfältig umsetzen und Grenzwerte sowie Fehlerfälle testen. |
 
-### Pflicht-Testkandidaten für C1
-
-F05, F06, F07, F09, F13, F15, F17: je mindestens ein positiver und ein negativer oder Grenzwerttest. Damit ergeben sich mindestens 14 Testfälle, darunter mindestens drei Sicherheitstests.
-
 ## Zuordnung zu Systemelemente ##

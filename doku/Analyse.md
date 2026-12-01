@@ -47,7 +47,6 @@ Funktionales Risiko = Eintretenswahrscheinlichkeit (ETW) × Ausmass. Beide Fakto
 | F17 | 3 | 5 | 15 | Mitglied trägt sich über eine unberechtigte Anfrage selbst eine Einführung ein. | 5 |
 | F18 | 2 | 2 | 4 | Angreifer missbraucht die Erinnerungsfunktion zum Versand unerwünschter E-Mails. | 2 |
 
-Besonders relevant sind Doppelbuchungen (Z4), fremde Stornierungen (Z10), Verletzungsgefahren durch fehlende Einführung oder beschädigte Werkzeuge (Z6/Z7) und Datenschutz (Z9). F18 wird trotz Ausschluss aus dem MVP bewertet.
 
 ## Risiko-Portfolio ##
 - X-Achse: funktionales Risiko; niedrig 1–12, hoch 13–25.
@@ -56,8 +55,6 @@ Besonders relevant sind Doppelbuchungen (Z4), fremde Stornierungen (Z10), Verlet
 ### Portfolio (Textdiagramm)
 
 <img width="878" height="779" alt="image" src="https://github.com/user-attachments/assets/fe4eacc0-4eba-4441-97bf-f932917aa3d9" />
-
-Das Textdiagramm zeigt die Quadrantenzuordnung schematisch, nicht massstabsgetreu. Die exakten Koordinaten stehen in A3.
 
 | Quadrant | Bezeichnung | Anforderungen | Konsequenz für Umsetzung und Testtiefe |
 |---|---|---|---|

@@ -64,3 +64,32 @@ Funktionales Risiko = Eintretenswahrscheinlichkeit (ETW) × Ausmass. Beide Fakto
 | Q4 unten rechts | Funktionskritisch | Keine | Geschäftslogik sorgfältig umsetzen und Grenzwerte sowie Fehlerfälle testen. |
 
 ## Zuordnung zu Systemelemente ##
+Die Zuordnung bezeichnet den primären Ort der verbindlichen Umsetzung. Client-Core bezeichnet hier grundlegende Darstellung und Bedienung, Client-Funktionalität interaktive Browserfunktionen und Server die verbindliche Geschäftslogik, Datenhaltung und Berechtigungen. Die genaue Definition des Unterrichtsmodells liegt nicht vor; diese Interpretation ist daher zu überprüfen.
+
+| ID | Client-Core | Client-Funktionalität | Server | Begründung |
+|---|:---:|:---:|:---:|---|
+| F01 | X | | | Darstellung des Katalogs im Client; verbindliche Verfügbarkeit stammt vom Server. |
+| F02 | | | X | Der Server muss die Ausleihdauer unabhängig von manipulierbaren Client-Eingaben prüfen. |
+| F03 | | | X | Nur der Server kann die gespeicherten Belegungen verbindlich prüfen. |
+| F04 | | | X | Die Terminregel muss auch bei direkten Anfragen gelten. |
+| F05 | | | X | Überlappungen müssen anhand gespeicherter Reservationen auch bei gleichzeitigen Anfragen verhindert werden. |
+| F06 | | | X | Der gespeicherte Sperrstatus darf nicht durch Client-Eingaben umgangen werden. |
+| F07 | | | X | Der Server muss die gespeicherte Einführung des angemeldeten Mitglieds prüfen. |
+| F08 | | | X | Der Server speichert die Reservation und leitet die Mitgliedsidentität aus der Anmeldung ab. |
+| F09 | | | X | Der Server prüft den Eigentümer auch bei direkt aufgerufenen Stornierungs-URLs. |
+| F10 | | | X | Die Freiwilligenrolle muss bei jeder Ausgabe serverseitig geprüft werden. |
+| F11 | | | X | Nur berechtigte Freiwillige dürfen den verbindlichen Kautionsstatus ändern. |
+| F12 | | | X | Der Server prüft Rolle und zulässige Zustandswerte vor dem Speichern. |
+| F13 | | | X | Die Sperre und deren Aufhebung müssen zentral gespeichert und gegen unberechtigte Änderungen geschützt werden. |
+| F14 | | | X | Nur berechtigte Rücknahmen dürfen den Ausleihstatus und die Verfügbarkeit ändern. |
+| F15 | | | X | Unberechtigten Mitgliedern dürfen Telefonnummern gar nicht erst übermittelt werden. |
+| F16 | | | X | Die Mitgliedersperre muss unabhängig vom Client verbindlich geprüft werden. |
+| F17 | | | X | Nur berechtigte Freiwillige dürfen Einführungen verbindlich erfassen. |
+| F18 | | | X | Zeitgesteuerter E-Mail-Versand erfolgt unabhängig vom Browser; nicht im MVP. |
+
+Clientseitige Zusatzprüfungen (Client-Funktionalität) können beispielsweise bei F02 und F04 sofortige Rückmeldungen geben. Sie ersetzen niemals die serverseitige Prüfung. F01 umfasst neben der Darstellung auch eine serverseitige Verfügbarkeitsberechnung; die Tabelle markiert primär die Darstellung.
+
+### Analyse-Freeze
+
+Nach Teil A wird die eigene Analyse abgegeben und nicht nachträglich überschrieben. Spätere Korrekturen werden als Befunde im PDCA-Protokoll dokumentiert.
+

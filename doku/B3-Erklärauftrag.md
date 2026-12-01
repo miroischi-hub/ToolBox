@@ -28,3 +28,14 @@ Es gibt zwei Schutzmechanismen:
 
 
 ## Nennen Sie eine Geschäftsregel, die Sie im Client und auf dem Server prüfen, und erklären Sie, warum die Prüfung im Client allein nicht genügt. ##
+
+Eine geeignete Geschäftsregel ist F06 – Gesperrte Werkzeuge dürfen nicht reserviert werden.
+
+Client: Bei einem gesperrten Werkzeug sollte die Schaltfläche zum Reservieren ausgeblendet oder deaktiviert werden.
+
+Server: In loans/views.py, Zeile 40, innerhalb der Funktion book(), wird unter anderem folgende Bedingung geprüft:
+tool.blocked
+
+Warum genügt die Client-Prüfung allein nicht?
+
+Ein Mitglied kann den HTML-Code im Browser manipulieren oder eine POST-Anfrage direkt an den Server senden. Ohne serverseitige Prüfung könnte dadurch trotz deaktivierter Schaltfläche ein gesperrtes Werkzeug reserviert werden.

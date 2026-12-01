@@ -55,17 +55,7 @@ Besonders relevant sind Doppelbuchungen (Z4), fremde Stornierungen (Z10), Verlet
 
 ### Portfolio (Textdiagramm)
 
-```text
-Sicherheitsrisiko
-5 |             F10 | F17 F15   F07/F09/F13  F05
-4 | F11/F14 F08/F12/F16 | F06
-3 | F02         F03 | 
-  |-----------------+--------------------------
-2 | F18 F01 F04     |
-1 |                 |
-  +-----------------+--------------------------> Funktionales Risiko
-       1–12                     13–25
-```
+<img width="878" height="779" alt="image" src="https://github.com/user-attachments/assets/fe4eacc0-4eba-4441-97bf-f932917aa3d9" />
 
 Das Textdiagramm zeigt die Quadrantenzuordnung schematisch, nicht massstabsgetreu. Die exakten Koordinaten stehen in A3.
 

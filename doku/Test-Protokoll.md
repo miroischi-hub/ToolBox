@@ -13,7 +13,7 @@ Grundlage: Risiko-Portfolio A4. Die folgenden Ergebnisse beruhen auf den Rückme
 | T05 | F07 | 20/5 | Mitglied mit Einführung | Elektrowerkzeug reservieren | Reservation möglich | Reservation möglich | Bestanden |
 | T06 | F07 | 20/5 | Mitglied ohne Einführung | Elektrowerkzeug reservieren | Ablehnung | Reservation nicht möglich | Bestanden |
 | T07 | F09 | 20/5 | Eigene Reservation | Stornierung prüfen | Stornierung möglich | Stornierung möglich | Bestanden |
-| T08 | F09 | 20/5 | Fremde Reservation | Fremde Stornierung prüfen; Angriffsweg nicht dokumentiert | Keine Stornierung | Nicht möglich | Gemäss Rückmeldung bestanden; Sicherheitsnachweis offen |
+| T08 | F09 | 20/5 | Fremde Reservation | Fremde Stornierung prüfen; Angriffsweg nicht dokumentiert | Keine Stornierung | Nicht möglich | Manuell bestanden; serverseitig durch C2 geprüft |
 | T09 | F13 | 20/5 | Rücknahme eines beschädigten Werkzeugs | Automatische Sperrung prüfen | Automatische Sperrung | Funktioniert | Bestanden |
 | T10 | F13 | 20/5 | Gesperrtes Werkzeug | Fortbestehen der Sperre prüfen | Sperre bleibt bestehen | Funktioniert | Bestanden |
 | T11 | F15 | 16/5 | Freiwilligenrolle | Telefonnummer eines Mitglieds einsehen | Sichtbar | Sichtbar (korrigierte Rückmeldung) | Bestanden |
@@ -24,7 +24,7 @@ Grundlage: Risiko-Portfolio A4. Die folgenden Ergebnisse beruhen auf den Rückme
 ## Auswertung
 
 - 14 positive manuelle Rückmeldungen, keine gemeldeten Funktionsfehler.
-- T08, T12 und T14 sind sicherheitsrelevante Prüfbereiche. Konkrete Angriffswege und serverseitige Nachweise fehlen. Die geforderten drei vollständigen Sicherheitstests sind damit noch nicht nachgewiesen.
+- T08 ist durch C2 serverseitig nachgewiesen. T12 und T14 bleiben ohne dokumentierten direkten Angriffsversuch; drei vollständige Sicherheitstests sind noch nicht nachgewiesen.
 - Nicht genannte Benutzer, Werkzeugnamen, Zeiträume und konkrete Eingaben sind nicht dokumentiert.
 - Das Protokoll wurde nachträglich mit KI aus den tatsächlichen Rückmeldungen zusammengestellt. Die Prüfbereiche wurden im Dialog vorgegeben; die eigenständige Testfall-Spezifikation ist nicht vollständig dokumentiert.
 
@@ -42,6 +42,16 @@ Ran 0 tests in 0.000s
 NO TESTS RAN
 ```
 
-Systemprüfung ohne gemeldete Probleme. Keine automatisierten Tests ausgeführt. Mindestens vier Django-TestCases inklusive eines Sicherheitstests sind noch nachzuweisen.
+Systemprüfung ohne gemeldete Probleme; zunächst keine Tests ausgeführt.
 
+Nach Ergänzung von `loans/tests.py` meldete der Benutzer vier ausgeführte Tests in 0.201 Sekunden und bestätigte `OK`.
 
+| Test-ID | Automatisierte Prüfung | Ergebnis |
+|---|---|---|
+| T02 | Überlappende Buchung per POST; nur eine Reservation bleibt | Bestanden |
+| T04 | POST für gesperrtes Werkzeug; keine Reservation entsteht | Bestanden |
+| T06 | POST ohne Einführung; keine Reservation entsteht | Bestanden |
+| T08 | Fremder Stornierungs-POST; HTTP 404, Status bleibt reserved | Bestanden |
+
+Commit: `283ba48` (C2: Automatisierte Tests F05 F06 F07 F09).
+Die Ergebnisse beruhen auf der gemeldeten lokalen Ausführung, nicht auf einer unabhängigen Wiederholung durch KI.

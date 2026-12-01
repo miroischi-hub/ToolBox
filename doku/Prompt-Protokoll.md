@@ -75,10 +75,4 @@
 
 ---
 
-## Nachweis und Einschränkungen
-
-- `283ba48` – C2: Automatisierte Tests F05 F06 F07 F09.
-- Vier automatisierte Tests bestanden (0.201 s, OK); 14 manuelle Prüfungen positiv zurückgemeldet.
-- Die Anforderungs-IDs wurden nachträglich zugeordnet. Der ursprüngliche Implementierungsauftrag war ein Sammelauftrag; einzelne funktionale Prompts sind nicht belegt.
-- P13 dokumentiert eine Korrektur des Testvorgehens, keine nachgewiesene Korrektur des Anwendungscodes.
 - Nicht alle serverseitigen Sicherheitsnachweise sind abgeschlossen.

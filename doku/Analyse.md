@@ -1,7 +1,7 @@
-### BPMN ###
+## BPMN ##
 <img width="2780" height="438" alt="image" src="https://github.com/user-attachments/assets/8f854cae-fafa-48ad-ac53-cf584f3166d4" />
 
-### Funktionale Anforderungen ###
+## Funktionale Anforderungen ##
 | ID | Aktivität | Prüfbare Anforderung | Quelle | MVP und Begründung |
 |---|---|---|---|---|
 | F01 | AK2 | Das System zeigt den Werkzeugkatalog mit Verfügbarkeit an. | Z1 | Ja – Grundfunktion |
@@ -23,7 +23,7 @@
 | F17 | Nebenprozess | Freiwillige können eine absolvierte Einführung erfassen. | Z7 | Ja – Berechtigungsverwaltung |
 | F18 | Nebenprozess | Das System versendet vor dem Rückgabetermin eine E-Mail-Erinnerung. | Z13 | Nein – spätere Erweiterung |
 
-### Risikoanalyse ###
+## Risikoanalyse ##
 Funktionales Risiko = Eintretenswahrscheinlichkeit (ETW) × Ausmass. Beide Faktoren liegen zwischen 1 und 5; das Sicherheitsrisiko ebenfalls zwischen 1 und 5. 1 bedeutet sehr gering, 5 sehr hoch.
 
 | ID | ETW | Ausmass | Funkt. Risiko | Konkrete Bedrohung (wer, was, wie) | Sich.-Risiko |
@@ -49,7 +49,7 @@ Funktionales Risiko = Eintretenswahrscheinlichkeit (ETW) × Ausmass. Beide Fakto
 
 Besonders relevant sind Doppelbuchungen (Z4), fremde Stornierungen (Z10), Verletzungsgefahren durch fehlende Einführung oder beschädigte Werkzeuge (Z6/Z7) und Datenschutz (Z9). F18 wird trotz Ausschluss aus dem MVP bewertet.
 
-### Risiko-Portfolio ###
+## Risiko-Portfolio ##
 
 
 ### Zuordnung zu Systemelemente ###

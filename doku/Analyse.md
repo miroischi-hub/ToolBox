@@ -89,7 +89,4 @@ Die Zuordnung bezeichnet den primären Ort der verbindlichen Umsetzung. Client-C
 
 Clientseitige Zusatzprüfungen (Client-Funktionalität) können beispielsweise bei F02 und F04 sofortige Rückmeldungen geben. Sie ersetzen niemals die serverseitige Prüfung. F01 umfasst neben der Darstellung auch eine serverseitige Verfügbarkeitsberechnung; die Tabelle markiert primär die Darstellung.
 
-### Analyse-Freeze
-
-Nach Teil A wird die eigene Analyse abgegeben und nicht nachträglich überschrieben. Spätere Korrekturen werden als Befunde im PDCA-Protokoll dokumentiert.
 

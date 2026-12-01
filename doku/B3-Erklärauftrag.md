@@ -10,6 +10,8 @@ Die entscheidende Bedingung lautet:
 start__lt=e, end__gt=s
 
 
+
+
 ## Was geschieht, wenn ein Mitglied die URL zum Stornieren einer fremden Reservation direkt im Browser eingibt? ##
 
 Die Stornierung einer fremden Reservation wird serverseitig verhindert. Die entsprechende Prüfung befindet sich in loans/views.py, Zeilen 48–54, in der Funktion cancel().
@@ -25,6 +27,8 @@ def cancel(request,pk):
 Es gibt zwei Schutzmechanismen:
 - Zeile 49 – @require_POST: Wird die URL direkt im Browser eingegeben, entsteht eine GET-Anfrage. Diese wird mit HTTP 405 (Method Not Allowed) abgelehnt.
 - Zeile 53 – member=request.user: Sollte das angemeldete Mitglied eine gültige POST-Anfrage manipulieren, wird geprüft, ob ihm die Reservation gehört. Bei einer fremden Reservation erhält es HTTP 404 (Not Found).
+
+
 
 
 ## Nennen Sie eine Geschäftsregel, die Sie im Client und auf dem Server prüfen, und erklären Sie, warum die Prüfung im Client allein nicht genügt. ##

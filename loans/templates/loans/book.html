@@ -1,0 +1,1 @@
+{% extends 'loans/base.html' %}{% block content %}<h2>{{ tool.name }} reservieren</h2><p>Samstag 09–12 Uhr, maximal sieben Tage.</p><form method="post">{% csrf_token %}{{ form.as_p }}<button>Reservation speichern</button></form>{% endblock %}
